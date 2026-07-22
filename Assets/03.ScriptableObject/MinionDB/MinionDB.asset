@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3db0cd67b28aaee418e78472320dea45, type: 3}
+  m_Name: MinionDB
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Units.MinionDatabase
+  _entries:
+  - Type: 0
+    Prefab: {fileID: 2098425497521877247, guid: 36bb32834108e7440ac1b823fdedd644, type: 3}
+    Data: {fileID: 11400000, guid: bcae4e549408aef45b3dc4659b6cf34d, type: 2}
+  - Type: 1
+    Prefab: {fileID: 7040863178944034883, guid: c025980750132d141a91a877e393391c, type: 3}
+    Data: {fileID: 11400000, guid: d0248f30172b3904e89b6335b9e93a9b, type: 2}
+  - Type: 2
+    Prefab: {fileID: 6535184262414538908, guid: 5ea7f4c889e4239448ceb00edc99c0d0, type: 3}
+    Data: {fileID: 11400000, guid: 630e84ef5a26d1145846695da50af473, type: 2}
+  - Type: 3
+    Prefab: {fileID: 3640459623958317550, guid: bb22132384b099140875d18b09e6ceab, type: 3}
+    Data: {fileID: 11400000, guid: 630e84ef5a26d1145846695da50af473, type: 2}
